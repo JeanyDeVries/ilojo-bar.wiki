@@ -1,4 +1,4 @@
-# Week 2:
+# Week 2
 I looked at our project and reviewed multiple elements:
 - We implemented breakdown elements in our project in GitHub. We did this in our issues. We added labels to differ the tasks. 
 - We implemented the MOSCOW to our project with must have, should have, could have and won't have. 
