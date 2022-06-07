@@ -19,9 +19,6 @@ Our client: Legacy | The Historical and Environmental Group of Nigeria, with in 
 
 In the first week we got to know our client. We had a talk with Femke van Zijel about our assignment. This gave us a lot of insight of what she wanted. She also gaves us the content we needed to work on the API etc. After our talk we made a debriefing, which you can see in the readme of this project. We send it to Femke and she said we got the idea and everything correctly. 
 
-# Talk with Joost
-Our standup with Joost went well. We talked about our first contact with the client and how it all went. We didn't had any time to code yet so we talked about what Femke wanted and how we implemented it in our concept. 
-
 # My part
 The first week was a bit short for coding. I made a start on making a 3D model of the building in Maya. I then realised it was too difficult for me with a few vague side blueprints we had. Thankfully Pepijn hired someone to make the building so thankfully I didn't have to do it anymore. 
 
