@@ -3,3 +3,8 @@ I looked at our project and reviewed multiple elements:
 - We implemented breakdown elements in our project in GitHub. We did this in our issues. We added labels to differ the tasks. 
 - We implemented the MOSCOW to our project with must have, should have, could have and won't have. 
 - There still needs to come a code guide. This way we have agreements on how we write our code. This way it will be consistent. 
+
+# Week 3
+This week I had a code review with Robert. I had a question about three.js. My concern was how long it loads, which isn't optimal. He said that I should just use lazy loading in the background. But I'm not a big fan of this solution. People in Nigeria use a lot of old phones, which even makes loading a 3D model load in the background heavy. I only want the user to load the model knowing that they know the consequences of how heavy it can be. 
+The other concern was related with browser technologies. He gave me an advice to make everything run on html only as much as possible. Have a nice zero state without js and css where people can rely on. 
+With the paralex scrolling, I needed to check if it was possible for the user, if not, just show the pure html. 
