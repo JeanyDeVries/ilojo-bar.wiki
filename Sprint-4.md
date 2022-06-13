@@ -1,5 +1,5 @@
 ## Talk with Joost
 
-## Talk with client
+## Talk with the client
 
 ## My part
