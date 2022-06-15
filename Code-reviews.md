@@ -8,3 +8,7 @@ I looked at our project and reviewed multiple elements:
 This week I had a code review with Robert. I had a question about three.js. My concern was how long it loads, which isn't optimal. He said that I should just use lazy loading in the background. But I'm not a big fan of this solution. People in Nigeria use a lot of old phones, which even makes loading a 3D model load in the background heavy. I only want the user to load the model knowing that they know the consequences of how heavy it can be. 
 The other concern was related with browser technologies. He gave me an advice to make everything run on html only as much as possible. Have a nice zero state without js and css where people can rely on. 
 With the paralex scrolling, I needed to check if it was possible for the user, if not, just show the pure html. 
+
+# Week 4
+Review ellkaars code
+Server caching ~ cloudflare
