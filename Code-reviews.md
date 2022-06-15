@@ -12,3 +12,4 @@ With the paralex scrolling, I needed to check if it was possible for the user, i
 # Week 4
 Review ellkaars code
 Server caching ~ cloudflare
+Feature detection op greensock
