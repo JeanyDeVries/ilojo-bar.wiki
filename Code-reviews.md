@@ -10,6 +10,4 @@ The other concern was related with browser technologies. He gave me an advice to
 With the paralex scrolling, I needed to check if it was possible for the user, if not, just show the pure html. 
 
 # Week 4
-Review ellkaars code
-Server caching ~ cloudflare
-Feature detection op greensock
+For this week I also had a code review with Robert. For our project it went swiftly, so I didn't had any specific questions or issues with my coding. But he did give me some pointers. One was that we should review our code, see if we can refactor some bits to make it run even better. For the caching that we want to implement later, we could do server caching. We can use cloudlfare for this, but this was also more of a tip for the client and the programmers later on (time is too limited for this). Plus for our fallbacks we can use feature detection to see if we should use our fallback or not. 
