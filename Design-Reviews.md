@@ -7,4 +7,9 @@ The first thing he noticed was the main screen on how vague it was on what the s
 A question I had was about the buttons and switch on how to implement the broken effect, which we also have on our logo. We first thought about masking, but Sanne said just use a image. We need to prevent using CSS or JS as much as possible. 
 
 # Week 4
-Add story text to button, when tabbing it reads the title plus makes it more tempting and clearer which story. Make the story pages better. Make the width less, because now you have to search where you were when you want to read the next line. Plus use float to allign images with text. Bigger font, not very readable on phone. Look at magazines for inspo
+This week I had a design review with vasilis. 
+He said that instead of having a discover button with the title above, maybe combine it. Because now the discover button is revealing and the title is not. Plus when you tab through the page you only see the anchor which says discover, which isn't clear on where it goes. So we could add the title to the anchor. The story page is also something that needs improvement. It is something we haven't paid much attention to, but it does need some restyling. A few tips he had about it was:
+- Make the width a bit less, now I have to search for the next line when reading
+- Let the images allign with the text
+- Make the text bigger, on phone it is a bit small
+- Look at magazines for some inspiration
