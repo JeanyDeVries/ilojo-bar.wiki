@@ -1,0 +1,3 @@
+Ilojo Bar of Casa do Fernandez was a national monument in Lagos, Nigeria, that was illegaly demolished in 2016. Ilojo bar was designed and build by Africans in the 19th century who returned from slavery in Brazil. Legacy wanted us to build a site that gives a remembrance of the building with it's many stories plus a visualisation of how it once was.
+
+This was our end assignment for the minor web development. In this chapter you can read our design rationale where we explain the problem and explain our solutions plus how we made them.
